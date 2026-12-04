@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Styling Basics</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="practical11.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      background-color: #d8f4bd;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    h1 {
+      color: #138104;
+    }
+
+    h2 {
+      color: #138104;
+    }
+    .example {
+      background-color: #d8f4bd;
+      padding: 12px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div align="center">
+    <h1>CSS Styling Basics</h1>
+</div>
+    <p>A simple guide to styling webpages with CSS.</p>
+ <p>
+    CSS (Cascading Style Sheets) controls how HTML content looks.
+    It can change colors, fonts, spacing, borders, and page layout.
+  </p>
+
+ <hr> <h2>Three ways to add CSS</h2><hr>
+
+  <h3>1. External CSS</h3>
+  <p>
+    External CSS refers to Cascading Style Sheets written in a separate file with a .css extension, which is then linked to one or more HTML pages. This method allows developers to control the appearance of multiple web pages from a single stylesheet
+  </p>
+  <p class="example">
+     Example -This paragraph can be styled in <code>practical1.css</code>.
+  </p>
+
+  <h3>2. Internal CSS</h3>
+  <p>
+    In internal CSS, the CSS code is embedded directly into the HTML file rather than being stored in a separate .css file.
+  </p>
+  <h3>3. Inline CSS</h3>
+  <p >
+    Inline CSS is a method of applying styles directly to an HTML tag using the style attribute.
+  </p>
+ <hr> <h2>The CSS box model</h2><hr>
+  <p>
+    Each HTML element can be thought of as a box. The box model includes:
+  </p>
+  <ul>
+    <li><strong>Content:</strong> The text or other items inside the element.</li>
+    <li><strong>Padding:</strong> Space between the content and the border.</li>
+    <li><strong>Border:</strong> The outline around the element.</li>
+    <li><strong>Margin:</strong> Space outside the border.</li>
+  </ul>
+</body>
+</html>
