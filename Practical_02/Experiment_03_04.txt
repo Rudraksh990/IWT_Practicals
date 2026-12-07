@@ -1,0 +1,23 @@
+Experiment No. 03-04
+
+Aim: Create a basic HTML5 personal profile webpage demonstrating document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Concept Used:
+
+1) HTML5 document structure: <!DOCTYPE html>, html, head, and body.
+2) Headings and paragraphs organize page content.
+3) Text elements such as strong and em add meaning and emphasis.
+4) Comments document source code and are not displayed.
+5) Anchor elements create hyperlinks.
+
+Application: A personal profile page can introduce a person, their interests, and useful contact or resource links.
+
+Implementation and Execution:
+Step 1: Create index.html in a project folder.
+Step 2: Add the HTML5 document structure, a page title, and profile content.
+Step 3: Include headings, paragraphs, formatted text, a source comment, and at least one working hyperlink.
+Step 4: Save the file and open it in a web browser.
+Step 5: Check the page content and follow the link.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

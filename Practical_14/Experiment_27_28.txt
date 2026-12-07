@@ -1,0 +1,23 @@
+Experiment No. 27-28
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concept Used:
+
+1) A flex container arranges its direct children along a main axis.
+2) justify-content distributes items along the main axis.
+3) align-items controls alignment on the cross axis.
+4) flex-direction changes the main axis; flex-wrap lets items move to another line.
+5) Flex sizing properties allow items to grow or shrink.
+
+Application: Flexbox supports adaptable menus and catalogues that remain organized at different screen widths.
+
+Implementation and Execution:
+Step 1: Create several menu or catalogue cards in a container.
+Step 2: Set the container to display:flex and add gaps.
+Step 3: Try direction, alignment, wrapping, and sizing properties.
+Step 4: Resize the browser to check how the cards adapt.
+Step 5: Adjust spacing and card sizing for narrow and wide screens.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

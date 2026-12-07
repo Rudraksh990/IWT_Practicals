@@ -1,0 +1,23 @@
+Experiment No. 15-16
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concept Used:
+
+1) The title element names the page in browser tabs and search results.
+2) Meta description summarizes page content.
+3) A favicon identifies the site in browser tabs.
+4) Semantic HTML and a clear heading structure communicate page organization.
+5) Descriptive text and useful links support discoverability.
+
+Application: Metadata and clear page structure help users and search engines understand a course webpage.
+
+Implementation and Execution:
+Step 1: Create index.html and add a meaningful title and meta description in head.
+Step 2: Add a favicon link and verify that the icon file path is correct.
+Step 3: Use semantic page regions and a clear heading hierarchy.
+Step 4: Write a concise description of the course and add relevant links.
+Step 5: Open the file in a browser and inspect its title, icon, and content.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

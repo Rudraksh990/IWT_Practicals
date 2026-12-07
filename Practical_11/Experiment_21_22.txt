@@ -1,0 +1,23 @@
+Experiment No. 21-22
+
+Aim: Create and style a webpage using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Concept Used:
+
+1) Inline CSS is written in an element style attribute.
+2) Internal CSS is written in a style element.
+3) External CSS is stored in a separate stylesheet.
+4) Selectors target elements; declarations set properties and values.
+5) CSS units, colors, and typography control appearance.
+
+Application: CSS separates presentation from content and provides reusable, consistent webpage styling.
+
+Implementation and Execution:
+Step 1: Create index.html and styles.css.
+Step 2: Add a small inline style and an internal style rule for demonstration.
+Step 3: Link styles.css from the page and add rules using element, class, and ID selectors.
+Step 4: Use colors, units, font properties, and text alignment.
+Step 5: Open the page in a browser and confirm the styles are applied.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

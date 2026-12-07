@@ -1,0 +1,23 @@
+Experiment No. 07-08
+
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concept Used:
+
+1) Unordered lists group items without sequence; ordered lists show sequence.
+2) Nested lists represent subtopics.
+3) Tables organize related information into rows and columns.
+4) Hyperlinks connect pages or resources.
+5) Navigation links move to page sections or other pages.
+
+Application: Course webpages use lists and tables to present topics, schedules, and resources clearly.
+
+Implementation and Execution:
+Step 1: Create index.html with a course heading and navigation links.
+Step 2: Add ordered and unordered lists, including one nested list.
+Step 3: Create a table for course schedule or subjects with proper headers.
+Step 4: Add useful hyperlinks and section navigation anchors.
+Step 5: Open the file in a browser and verify that links work.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

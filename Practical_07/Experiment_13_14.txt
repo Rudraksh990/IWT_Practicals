@@ -1,0 +1,23 @@
+Experiment No. 13-14
+
+Aim: Enhance a student registration form with HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concept Used:
+
+1) required prevents submission when a required value is missing.
+2) type=email checks for email-shaped input.
+3) min and max constrain numeric values.
+4) minlength and maxlength limit text length.
+5) pattern checks text against a specified format.
+
+Application: Client-side validation gives users immediate feedback and helps reduce incomplete or incorrectly formatted form entries.
+
+Implementation and Execution:
+Step 1: Create a registration form with labeled controls.
+Step 2: Set required on fields that must be completed.
+Step 3: Use email, numeric limits, text length limits, and pattern where appropriate.
+Step 4: Open the page in a browser and submit empty and invalid values.
+Step 5: Correct the values and confirm the browser accepts valid entries.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

@@ -1,0 +1,23 @@
+Experiment No. 17-18
+
+Aim: Create a college/student portal webpage with organized navigation, structured content, buttons, forms, and feedback messages, applying basic UI/UX principles.
+
+Concept Used:
+
+1) Consistent navigation helps users find sections.
+2) Clear headings and content grouping make information easier to scan.
+3) Buttons should use clear action labels.
+4) Forms need understandable labels and feedback.
+5) Consistent spacing and visual hierarchy improve ease of use.
+
+Application: A well-organized portal helps students reach notices, services, and forms with fewer steps.
+
+Implementation and Execution:
+Step 1: Create a page with a header and clearly labeled navigation.
+Step 2: Group portal content into sections such as notices, courses, and services.
+Step 3: Add an action button and a labeled form.
+Step 4: Provide a visible feedback message area.
+Step 5: Open the page in a browser and check that the main actions and sections are easy to find.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

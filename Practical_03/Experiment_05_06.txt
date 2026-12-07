@@ -1,0 +1,23 @@
+Experiment No. 05-06
+
+Aim: Build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside, and footer.
+
+Concept Used:
+
+1) Semantic elements describe the purpose of page regions.
+2) header and footer identify introductory and closing content.
+3) nav groups navigation links.
+4) main page content can be grouped into section and article elements.
+5) aside contains related supporting information.
+
+Application: Semantic structure improves readability, accessibility, and maintainability of department websites.
+
+Implementation and Execution:
+Step 1: Create index.html.
+Step 2: Add a header with the department name and a nav menu.
+Step 3: Create sections and an article for department information.
+Step 4: Add an aside for related notices or contact details and a footer.
+Step 5: Open the file in a browser and inspect the page structure.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

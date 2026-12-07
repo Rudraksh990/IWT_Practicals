@@ -1,0 +1,22 @@
+Experiment No. 01-02
+
+Aim: Explain client-server architecture and observe HTTP requests and responses using browser developer tools.
+
+Concept Used:
+
+1) Client: A browser sends a request for a resource.
+2) Server: Receives the request, processes it, and returns a response.
+3) HTTP: Defines how requests and responses are structured.
+4) Developer Tools: The Network panel shows request methods, status codes, headers, timing, and response data.
+
+Application: Understanding HTTP helps diagnose loading problems, inspect website behavior, and communicate how browsers and servers exchange data.
+
+Implementation and Execution:
+Step 1: Open a website in a browser.
+Step 2: Open Developer Tools (F12 or Ctrl+Shift+I) and select the Network panel.
+Step 3: Reload the page and select a request.
+Step 4: Observe its method, URL, status code, request/response headers, and response body.
+Step 5: Note the client request and corresponding server response.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

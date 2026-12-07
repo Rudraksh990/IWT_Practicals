@@ -1,0 +1,23 @@
+Experiment No. 19-20
+
+Aim: Improve a student webpage with semantic HTML, meaningful labels, image alternative text, accessible form controls, keyboard-friendly navigation, and accessibility features.
+
+Concept Used:
+
+1) Semantic elements communicate page structure.
+2) Labels give form controls accessible names.
+3) Alternative text describes meaningful images.
+4) Keyboard users need visible focus and usable navigation.
+5) Sufficient contrast and clear instructions help more users.
+
+Application: Accessible webpages can be used by people with different abilities and input methods.
+
+Implementation and Execution:
+Step 1: Review the page structure and replace generic elements with suitable semantic elements.
+Step 2: Add labels to every form control and meaningful alt text to images.
+Step 3: Navigate links and controls using only the keyboard.
+Step 4: Check that focus is visible and text is readable against its background.
+Step 5: Correct issues and repeat the keyboard review.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

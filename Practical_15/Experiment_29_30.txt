@@ -1,0 +1,22 @@
+Experiment No. 29-30
+
+Aim: Create a responsive webpage for a news portal using viewport units, relative units, breakpoints, and media queries.
+
+Concept Used:
+
+1) The viewport meta tag helps pages match the device width.
+2) Relative units such as %, rem, and vw adapt to screen or text size.
+3) Media queries apply styles at chosen viewport widths.
+4) Breakpoints are points where layout changes to suit available space.
+
+Application: Responsive layouts make news content readable and usable on phones, tablets, and desktop screens.
+
+Implementation and Execution:
+Step 1: Create a news page with a header, navigation, and article cards.
+Step 2: Add the viewport meta tag.
+Step 3: Use relative units for flexible widths and spacing.
+Step 4: Write media queries to adapt columns and navigation at smaller widths.
+Step 5: Resize the browser or use device emulation to review the layout.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

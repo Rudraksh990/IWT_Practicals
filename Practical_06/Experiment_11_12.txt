@@ -1,0 +1,23 @@
+Experiment No. 11-12
+
+Aim: Create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Concept Used:
+
+1) Forms collect user input using form controls.
+2) Labels identify controls and improve usability.
+3) Radio buttons select one option from a group.
+4) Checkboxes allow independent selections.
+5) Select, textarea, and buttons support choices, longer input, and form actions.
+
+Application: Online registration forms collect student details and preferences in a structured way.
+
+Implementation and Execution:
+Step 1: Create a form in index.html.
+Step 2: Add labeled text and password fields.
+Step 3: Add grouped radio buttons, checkboxes, a dropdown, and a textarea.
+Step 4: Add submit and reset buttons.
+Step 5: Open the file in a browser and try each control.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

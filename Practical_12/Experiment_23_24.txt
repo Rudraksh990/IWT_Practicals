@@ -1,0 +1,23 @@
+Experiment No. 23-24
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+Concept Used:
+
+1) Element selectors target HTML element names.
+2) Class selectors can be reused; ID selectors identify a unique element.
+3) Attribute selectors match elements by attributes or values.
+4) Combined selectors target elements based on relationships or multiple conditions.
+5) Specificity helps determine which conflicting rule applies; some properties inherit from parent elements.
+
+Application: Understanding selector matching, specificity, and inheritance helps create predictable styles and resolve CSS conflicts.
+
+Implementation and Execution:
+Step 1: Create a profile page with elements using classes, an ID, and attributes.
+Step 2: Write element, class, ID, attribute, and combined CSS selectors.
+Step 3: Add overlapping declarations to observe specificity.
+Step 4: Set an inheritable property on a parent and observe it on child content.
+Step 5: Open the page and inspect the computed styles in Developer Tools.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

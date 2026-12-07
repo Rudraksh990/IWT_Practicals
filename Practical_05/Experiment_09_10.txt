@@ -1,0 +1,23 @@
+Experiment No. 09-10
+
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Concept Used:
+
+1) The img element displays an image and uses alt text.
+2) The audio element can provide playback controls.
+3) The video element embeds video and can provide playback controls.
+4) Source paths and supported formats affect whether media loads.
+5) Accessible descriptions help users understand media.
+
+Application: Event pages can share posters, announcements, and recordings with attendees.
+
+Implementation and Execution:
+Step 1: Create an event page and place media files in the project folder.
+Step 2: Add an event image with descriptive alt text.
+Step 3: Embed audio and video with controls and suitable source paths.
+Step 4: Save the page and open it in a browser.
+Step 5: Confirm the image appears and the media controls can play available files.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)
